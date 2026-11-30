@@ -1,0 +1,14 @@
+dist/
+*.zip
+*.crx
+*.pem
+*.pfx
+*.p12
+*.jks
+.env
+.venv/
+__pycache__/
+node_modules/
+store/.telegraph_token
+Thumbs.db
+desktop.ini
