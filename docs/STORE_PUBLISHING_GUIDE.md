@@ -35,7 +35,7 @@
 | <https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-25> | **Опубликованная политика** — этот URL вставлять в магазины. |
 | `THIRD_PARTY_NOTICES.txt` | Уведомления qrcodejs (MIT) и cadesplugin_api.js. |
 
-Политика и инструкции уже опубликованы. Разработчик: «Проект ScannerZnak (сканер кодов
+Политика и инструкции уже опубликованы. Разработчик: «ZnakScan (сканер кодов
 маркировки)», e-mail `sensor.ru+addon@gmail.com`. В поле Support URL указывайте
 страницу инструкции по расширению:
 `https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-25`.
@@ -144,7 +144,7 @@ host https://markirovka.crpt.ru/*. Сторонние библиотеки: qrco
 ```
 MIT License
 
-Copyright (c) 2026 Проект ScannerZnak
+Copyright (c) 2026 ZnakScan
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -33,7 +33,7 @@ QR-кода и текста.
 1. Скопируйте папку `tools/cz-token-ext` в постоянное место, например:
 
    ```powershell
-   Copy-Item -Recurse "D:\Neuro\ScannerZnak\tools\cz-token-ext" "$env:USERPROFILE\cz-token-ext"
+   Copy-Item -Recurse ".\tools\cz-token-ext" "$env:USERPROFILE\cz-token-ext"
    ```
 
    Не кладите расширение в корень `C:\` — обычный пользователь часто не может
