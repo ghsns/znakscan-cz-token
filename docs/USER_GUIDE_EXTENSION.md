@@ -1,6 +1,6 @@
 # Инструкция: установить и использовать расширение «Токен True API для ЧЗ»
 
-**Опубликовано:** <https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-25>
+**Опубликовано:** <https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-30>
 
 Понадобится 5 минут.
 

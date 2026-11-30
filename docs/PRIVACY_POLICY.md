@@ -2,7 +2,7 @@
 
 Дата: 2026-11-25.
 
-**Опубликовано:** <https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-25>
+**Опубликовано:** <https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-30>
 
 Расширение «Токен True API для ЧЗ» (далее — Расширение) помогает получить
 временный токен True API с помощью сертификата УКЭП и показать его в виде

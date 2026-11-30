@@ -85,11 +85,11 @@ True API по сертификату УКЭП и показывает его в 
 ## Ссылки
 
 - Privacy policy (готово, опубликовано):
-  `https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-25`
+  `https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-30`
 - Support page (готово, опубликовано) — подходит для поля Support URL:
-  `https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-25`
+  `https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-30`
 - Инструкция по PowerShell (можно давать пользователям):
-  `https://telegra.ph/Kak-poluchit-QR-kod-tokena-CHestnogo-ZNAKa-cherez-PowerShell-11-25`
+  `https://telegra.ph/Kak-poluchit-QR-kod-tokena-CHestnogo-ZNAKa-cherez-PowerShell-11-30`
 - Исходный код / инструкции (если есть публичный репозиторий): укажите ссылку.
 
 Политика размещена на **публичном HTTPS-адресе** (Telegra.ph). Если понадобится
@@ -132,7 +132,7 @@ True API с того же origin. На других сайтах скрипты 
 - Данные **не продаются**, **не используются для рекламы/аналитики** и **не
   передаются разработчику**.
 - Политика конфиденциальности:
-  `https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-25`
+  `https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-30`
 
 ## Ключевые слова (если поле есть)
 

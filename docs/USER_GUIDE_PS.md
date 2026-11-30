@@ -1,6 +1,6 @@
 # Инструкция: получить QR-код токена через PowerShell
 
-**Опубликовано:** <https://telegra.ph/Kak-poluchit-QR-kod-tokena-CHestnogo-ZNAKa-cherez-PowerShell-11-25>
+**Опубликовано:** <https://telegra.ph/Kak-poluchit-QR-kod-tokena-CHestnogo-ZNAKa-cherez-PowerShell-11-30>
 
 Понадобится 5–10 минут в первый
 раз и несколько секунд в следующие дни.

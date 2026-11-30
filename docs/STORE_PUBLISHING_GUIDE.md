@@ -32,13 +32,13 @@
 | `store/web-extension/promo-440x280.png` | Small promo tile для Chrome (опционально). |
 | `docs/STORE_LISTING.md` | Готовые тексты и обоснование разрешений. |
 | `docs/privacy-policy.html` | Политика конфиденциальности (локальная копия). |
-| <https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-25> | **Опубликованная политика** — этот URL вставлять в магазины. |
+| <https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-30> | **Опубликованная политика** — этот URL вставлять в магазины. |
 | `THIRD_PARTY_NOTICES.txt` | Уведомления qrcodejs (MIT) и cadesplugin_api.js. |
 
 Политика и инструкции уже опубликованы. Разработчик: «ZnakScan (сканер кодов
 маркировки)», e-mail `sensor.ru+addon@gmail.com`. В поле Support URL указывайте
 страницу инструкции по расширению:
-`https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-25`.
+`https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-30`.
 
 ---
 
@@ -100,7 +100,7 @@
   связано расширение (для нас — `markirovka.crpt.ru`, но он не наш). Политику
   сюда не вставлять: поле не для этого.
 - **Extension support page URL** — страница инструкции:
-  `https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-25`.
+  `https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-30`.
 - **Extension source code URL (public)** — только если исходники реально
   выложены публично.
 - **Extension source code URL (required only for Opera moderators)** — пока
@@ -111,7 +111,7 @@
 - **License URL** — пусто.
 - **Full license text** — вставить текст MIT (ниже).
 - **Privacy policy URL** —
-  `https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-25`
+  `https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-30`
 - **Full privacy policy text** — можно оставить пустым: достаточно URL.
 - **Информация для модератора (reviewer notes)** — если такого поля нет,
   напишите это в Conversation после отправки. Готовый текст:
@@ -257,13 +257,13 @@ SOFTWARE.
    - Screenshots: `store/web-extension/chrome-1280x800.png` (1280×800)
    - Icon 128×128: из `icons/icon128.png`
    - Homepage/Support: страница инструкции
-     `https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-25`
+     `https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-30`
 4. **Privacy practices**:
    - отметьте обработку **Authentication information** (токен);
    - укажите, что данные не продаются, не используются для рекламы и не
      передаются разработчику;
    - вставьте ссылку:
-     `https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-25`
+     `https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-30`
 5. **Permissions justification**:
    - `scripting` — внедрение панели только на `markirovka.crpt.ru` для доступа
      к КриптоПро-плагину и штатным методам True API;
@@ -302,7 +302,7 @@ SOFTWARE.
 - [ ] Иконки 16/32/48/128 на месте, стиль одинаковый.
 - [ ] Скриншоты 800×600 (Opera) и 1280×800 (Chrome), без чужих расширений.
 - [x] Политика конфиденциальности опубликована на HTTPS:
-  <https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-25>
+  <https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-30>
 - [ ] В описании есть «неофициальное» и «Windows only».
 - [ ] В разрешениях только `scripting` и `markirovka.crpt.ru`.
 - [ ] Проверена локальная установка свежего ZIP.

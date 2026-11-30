@@ -47,7 +47,7 @@ QR-страницу. Нужен, когда расширение постави�
 После установки откройте `markirovka.crpt.ru`, войдите в личный кабинет и
 нажмите кнопку расширения. Панель подскажет, что делать.
 
-Подробно: <https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-25>
+Подробно: <https://telegra.ph/Kak-ustanovit-rasshirenie-Token-True-API-dlya-CHZ-i-poluchit-QR-kod-11-30>
 
 ### Скрипт
 
@@ -65,7 +65,7 @@ QR-страницу. Нужен, когда расширение постави�
 Скрипт покажет список сертификатов, если отпечаток не указан. PIN
 запрашивается только окном КриптоПро CSP и нигде не сохраняется.
 
-Подробно: <https://telegra.ph/Kak-poluchit-QR-kod-tokena-CHestnogo-ZNAKa-cherez-PowerShell-11-25>
+Подробно: <https://telegra.ph/Kak-poluchit-QR-kod-tokena-CHestnogo-ZNAKa-cherez-PowerShell-11-30>
 
 ## Кэш и форматы QR
 
@@ -92,7 +92,7 @@ QR содержит один из форматов:
   отправляются разработчику.
 - Кэш и QR-страница создаются локально; токен можно удалить в любой момент.
 
-Политика конфиденциальности: <https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-25>
+Политика конфиденциальности: <https://telegra.ph/Politika-konfidencialnosti--Token-True-API-dlya-CHZ-11-30>
 
 ## Документация
 
